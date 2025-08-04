@@ -1,0 +1,566 @@
+header{
+    animation:header linear 0.4s;
+    animation-timing-function: ease-in;
+    opacity: 0;
+    animation-fill-mode: forwards;
+
+}
+@keyframes header{
+    0%{
+        opacity: 0;
+        Scale:400%;
+    }
+    50%{
+        opacity: 1;
+        scale:350%;
+    }
+    100%{
+        opacity: 1;
+        scale:100%;
+    }
+}
+h2{
+    animation: nama linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.6s;
+
+}
+@keyframes nama{
+    0%{
+        transform: translateX(-20%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0%);
+        opacity: 1;
+    }  
+}
+.subnama{
+    animation: subnama linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.2s;
+}
+@keyframes subnama{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.tentang_saya{
+    animation: tentang_saya linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.3s;
+
+}
+@keyframes tentang_saya{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    } 
+}
+.judul1{
+    animation: judul1 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.4s;
+}
+@keyframes judul1{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.box{
+    animation: box linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+@keyframes box{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p1{
+    animation: p1 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.6s;
+}
+@keyframes p1{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.skill_saya{
+    animation: skill_saya linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 0.8s;
+
+}
+@keyframes skill_saya{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    } 
+}
+.judul2{
+    animation: judul2 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+}
+@keyframes judul2{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.box2{
+    animation: box2 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.1s;
+}
+@keyframes box2{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.judul3{
+    animation: judul3 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.3s;
+}
+@keyframes judul3{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p2{
+    animation: p2 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.4s;
+}
+.box4{
+    animation: box4 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.5s;
+}
+@keyframes box4{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p2{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+
+.judul4{
+    animation: judul4 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.5s;
+}
+@keyframes judul4{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p3{
+    animation: p3 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.6s;
+}
+.box5{
+    animation: box5 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.6s;
+}
+@keyframes box5{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p3{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+
+.judul5{
+    animation: judul5 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.7s;
+}
+@keyframes judul5{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p4{
+    animation: p4 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.8s;
+}
+.box6{
+    animation: box6 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.9s;
+}
+@keyframes box6{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p4{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.judul6{
+    animation: judul6 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.9s;
+}
+@keyframes judul6{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p5{
+    animation: p5 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2s;
+}
+.box7{
+    animation: box7 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.1s;
+}
+@keyframes box7{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p5{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.judul7{
+    animation: judul7 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.1s;
+}
+@keyframes judul7{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p6{
+    animation: p6 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.2s;
+}
+.box8{
+    animation: box8 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.3s;
+}
+@keyframes box8{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p6{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.judul8{
+    animation: judul8 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.3s;
+}
+@keyframes judul8{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.p7{
+    animation: p7 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.4s;
+}
+.box9{
+    animation: box9 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.5s;
+}
+@keyframes box9{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+@keyframes p7{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.judul9{
+    animation: judul9 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.5s;
+}
+@keyframes judul9{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.box3{
+    animation: box3 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.6s;
+}
+@keyframes box3{
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.email{
+    animation: email linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.7s;
+}
+@keyframes email{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+.wa{
+    animation: wa linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.8s;
+}
+@keyframes wa{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
+h5{
+    animation: h5 linear 1s;
+    animation-timing-function: ease;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.9s;
+}
+@keyframes h5{
+    0%{
+        transform: translateY(60%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 1;
+    }  
+}
